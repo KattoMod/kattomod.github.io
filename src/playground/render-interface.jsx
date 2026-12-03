@@ -57,7 +57,7 @@ const handleClickAddonSettings = addonId => {
 
 const messages = defineMessages({
     defaultTitle: {
-        defaultMessage: 'Run Scratch projects faster',
+        defaultMessage: 'Power-Up Your Coding',
         description: 'Title of homepage',
         id: 'tw.guiDefaultTitle'
     }
