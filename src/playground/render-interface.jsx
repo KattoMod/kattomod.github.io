@@ -132,9 +132,9 @@ const Footer = () => (
                         {/* Do not translate */}
                         {'TurboWarp Desktop'}
                     </a>
-                    <a href="https://packager.turbowarp.org/">
+                    <a href="https://kattomod.github.io/KattoMod-Packager/">
                         {/* Do not translate */}
-                        {'TurboWarp Packager'}
+                        {'KattoMod Packager'}
                     </a>
                     <a href="https://docs.turbowarp.org/embedding">
                         <FormattedMessage
@@ -283,12 +283,51 @@ class Interface extends React.Component {
                                 <p>
                                     <FormattedMessage
                                         // eslint-disable-next-line max-len
-                                        defaultMessage="{APP_NAME} is a Scratch mod that compiles projects to JavaScript to make them run really fast. Try it out by inputting a project ID or URL above or choosing a featured project below."
-                                        description="Description of TurboWarp on the homepage"
+                                        defaultMessage="{kattoMod} is a mod of {turboWarp} that adds new features and extensions to the editor. {turboWarp} is a {scratch} mod that compiles projects to JavaScript to make them run really fast. Try it out by inputting a project ID or URL above or choosing a featured project below."
+                                        description="Description of KattoMod on the homepage"
                                         id="tw.home.description"
                                         values={{
-                                            APP_NAME
-                                        }}
+                                            APP_NAME,
+											kattoMod: (
+                                                <a
+												style={{
+                                                color: '#00dcbd',
+                                                cursor: 'pointer'
+                                            }}
+                                              href="https://kattomod.github.io/"
+                                              target="_blank"
+                                              rel="noreferrer"
+                                                   >
+                                              {'KattoMod'}
+                                               </a>
+                                               ),
+										turboWarp: (
+                                                <a
+												style={{
+                                                color: '#FF4C4C',
+                                                cursor: 'pointer'
+                                            }}
+                                                href="https://turbowarp.org/"
+                                              target="_blank"
+                                              rel="noreferrer"
+                                                   >
+                                              {'TurboWarp'}
+                                               </a>
+                                               ),
+										scratch: (
+                                                <a
+												style={{
+                                                color: '#FCA919',
+                                                cursor: 'pointer'
+                                            }}
+                                                href="https://scratch.mit.edu/"
+                                              target="_blank"
+                                              rel="noreferrer"
+                                                   >
+                                              {'Scratch'}
+                                               </a>
+                                               ),
+                                            }}
                                     />
                                 </p>
                             </div>
