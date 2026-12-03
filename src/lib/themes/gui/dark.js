@@ -5,7 +5,7 @@ const guiColors = {
     'ui-secondary': '#1e1e1e',
     'ui-tertiary': '#2e2e2e',
 
-    'ui-modal-overlay': '#333333aa',
+    'ui-modal-overlay': 'var(--motion-primary-transparent)',
     'ui-modal-background': '#111111',
     'ui-modal-foreground': '#eeeeee',
     'ui-modal-header-background': '#333333',
@@ -17,7 +17,9 @@ const guiColors = {
 
     'text-primary': '#eeeeee',
 
-    'menu-bar-background': '#333333',
+    'menu-bar-background': 'var(--looks-secondary-dark)',
+    'menu-bar-background-image': 'none',
+    'menu-bar-foreground': '#ffffff',
 
     'assets-background': '#111111',
 
