@@ -751,6 +751,10 @@ const extraTurboWarpBlocks = `
 <block type="argument_reporter_boolean"><field name="VALUE">is compiled?</field></block>
 <block type="argument_reporter_boolean"><field name="VALUE">is TurboWarp?</field></block>
 `;
+const extraKattoModBlocks = `
+<block type="argument_reporter_boolean"><field name="VALUE">is compiled?</field></block>
+<block type="argument_reporter_boolean"><field name="VALUE">is KattoMod?</field></block>
+`;
 /* eslint-enable no-unused-vars */
 
 const xmlOpen = '<xml style="display: none">';
@@ -808,6 +812,10 @@ const makeToolboxXML = function (isInitialSetup, isStage = true, targetId, categ
     if (turbowarpXML && !turbowarpXML.includes(extraTurboWarpBlocks)) {
         turbowarpXML = turbowarpXML.replace('<block', `${extraTurboWarpBlocks}<block`);
     }
+    let kattomodXML = moveCategory('katto');
+    if (kattomodXML && !kattomodXML.includes(extraKattoModBlocks)) {
+        kattomodXML = kattomodXML.replace('<block', `${extraKattoModBlocks}<block`);
+    }
 
     const everything = [
         xmlOpen,
@@ -824,6 +832,9 @@ const makeToolboxXML = function (isInitialSetup, isStage = true, targetId, categ
 
     if (turbowarpXML) {
         everything.push(gap, turbowarpXML);
+    }
+    if (kattomodXML) {
+        everything.push(gap, kattomodXML);
     }
 
     for (const extensionCategory of categoriesXML) {
