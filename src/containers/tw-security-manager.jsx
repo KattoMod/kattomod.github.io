@@ -26,9 +26,12 @@ const manuallyTrustExtension = url => {
 const isTrustedExtension = url => (
     // Always trust our official extension repostiory.
     url.startsWith('https://extensions.turbowarp.org/') ||
+    url.startsWith('https://kattomod.github.io/') ||
 
     // For development.
     url.startsWith('http://localhost:8000/') ||
+    url.startsWith('http://localhost:3000/') ||
+    url.startsWith('http://localhost:8601/') ||
 
     extensionsTrustedByUser.has(url)
 );

@@ -50,6 +50,7 @@ import gdxforConnectionIconURL from './gdxfor/gdxfor-illustration.svg';
 import gdxforConnectionSmallIconURL from './gdxfor/gdxfor-small.svg';
 
 import twIcon from './tw/tw.svg';
+import kattoIcon from './katto/katto.svg';
 import customExtensionIcon from './custom/custom.svg';
 import returnIcon from './custom/return.svg';
 import galleryIcon from './gallery/gallery.svg';
@@ -385,7 +386,7 @@ export default [
     {
         name: (
             <FormattedMessage
-                defaultMessage="{APP_NAME} Blocks"
+                defaultMessage="TurboWarp Blocks"
                 description="Name of the strange 'TurboWarp Blocks' extension"
                 id="tw.twExtension.name"
                 values={{
@@ -404,6 +405,30 @@ export default [
         ),
         incompatibleWithScratch: true,
         tags: ['tw'],
+        featured: true
+    },
+	{
+        name: (
+            <FormattedMessage
+                defaultMessage="{APP_NAME} Blocks"
+                description="Name of the strange 'KattoMod Blocks' extension"
+                id="tw.kattoExtension.name"
+                values={{
+                    APP_NAME
+                }}
+            />
+        ),
+        extensionId: 'katto',
+        iconURL: kattoIcon,
+        description: (
+            <FormattedMessage
+                defaultMessage="A collection of some oddly useful blocks."
+                description="Description of the strange 'KattoMod Blocks' extension"
+                id="tw.kattoExtension.description"
+            />
+        ),
+        incompatibleWithScratch: true,
+        tags: ['katto'],
         featured: true
     },
     {

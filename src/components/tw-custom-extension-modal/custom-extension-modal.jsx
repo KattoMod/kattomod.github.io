@@ -86,7 +86,7 @@ const CustomExtensionModal = props => (
                         value={props.url}
                         onChange={props.onChangeURL}
                         onKeyDown={props.onKeyDown}
-                        placeholder="https://extensions.turbowarp.org/..."
+                        placeholder="https://kattomod.github.io/KattoMod-ExtensionGallery/..."
                         autoFocus
                     />
                 </React.Fragment>
@@ -134,7 +134,7 @@ const CustomExtensionModal = props => (
                             onChange={props.onChangeUnsandboxed}
                         />
                         <FormattedMessage
-                            defaultMessage="Run without sandbox"
+                            defaultMessage="Run with a full access"
                             description="Message that appears in custom extension prompt"
                             id="tw.customExtensionModal.unsandboxed"
                         />
@@ -143,7 +143,7 @@ const CustomExtensionModal = props => (
                         <p className={styles.unsandboxedWarning}>
                             <FormattedMessage
                                 // eslint-disable-next-line max-len
-                                defaultMessage="Loading extensions without the sandbox is dangerous and should not be enabled if you don't know what you're doing."
+                                defaultMessage="Loading extensions with a full access is dangerous and should not be enabled if you don't know what you're doing."
                                 description="Warning that appears when disabling extension security sandbox"
                                 id="tw.customExtensionModal.unsandboxedWarning1"
                             />
